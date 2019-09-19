@@ -3,6 +3,6 @@
 Quick Start:
 
 1. Open the terminal.
-2. 0
+2. 
  
 
