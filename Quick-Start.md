@@ -1,6 +1,4 @@
-### Welcome to the Pi-Hole-Updater wiki!
-
-Quick Start:
+### Quick Start:
 
 1. Open the terminal.
 2. Move the `settings` file to the root of your storage card.
